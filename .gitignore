@@ -2,7 +2,7 @@
 .idea/
 
 # Bazel output
-bazel-*/
+bazel-*
 
 # CMake (phòng khi dùng)
 cmake-build-*/
