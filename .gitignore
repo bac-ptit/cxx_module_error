@@ -1,0 +1,11 @@
+.clwb/
+.idea/
+
+# Bazel output
+bazel-*/
+
+# CMake (phòng khi dùng)
+cmake-build-*/
+
+# OS junk
+.DS_Store
